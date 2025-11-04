@@ -10,8 +10,8 @@
 
     <h2>Categories</h2>
     <ul>
-        @foreach($serial as $si)
-            <li>{{$si}}</li>
+        @foreach($categories as $category)
+            <li>{{$category->name}}</li> <span>{{$category->description}}</span>
         @endforeach
     </ul>
 </body>
